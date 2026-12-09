@@ -6,6 +6,8 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: python token_bot.py
     envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
       - key: TG_BOT_TOKEN
         sync: false
       - key: TG_OWNER_ID
